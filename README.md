@@ -53,7 +53,7 @@ Dado que este proyecto es totalmente estático, no es necesario instalar depende
 
 - **Autor:** Chris Seigle
 - **Agencia:** Seigle Studio / Kriollo Works
-- **Website en Vivo:** [https://studio.seigle.xyz/](https://studio.seigle.xyz/)
+- **Website en Vivo:** [https://seigle.xyz/](https://seigle.xyz/)
 - **Contacto Directo:** [chris@seigle.xyz](mailto:chris@seigle.xyz)
 
 ---
