@@ -47,7 +47,6 @@ Table of contents
 
 -------------------------------------------------------------------*/
 /* Fonts */
-@import "https://fonts.googleapis.com/css?family=Montserrat:200,500,700,800|Gloria+Hallelujah";
 /* Fonts and Plugins */
 @import url(../fonts/fontawesome/css/fontawesome.min.css);
 @import url(../fonts/fontawesome/css/brands.min.css);
@@ -3221,3 +3220,7 @@ nav.nav-demo {
 }
 
 /*# sourceMappingURL=main.css.map */
+
+/* Fachada de video: carga Vimeo solo al hacer clic (sin cookies de terceros al abrir) */
+.vimeo-facade{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111;color:#fff;font-size:64px;cursor:pointer}
+.vimeo-facade:hover{background:#1c58ed}
