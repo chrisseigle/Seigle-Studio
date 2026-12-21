@@ -1,0 +1,13 @@
+# Studio Seigle
+
+> Agencia de marketing y branding: estrategia, identidad visual, contenido, publicidad, SEO y sitios web, con foco en hospitalidad, turismo y gastronomía. Diseño funcional y crecimiento digital para PyMEs. Contacto: chris@seigle.xyz.
+
+## Páginas principales
+
+- [Inicio](https://seigle.xyz/): presentación de la agencia, servicios, casos de éxito y contacto (español).
+- [Home](https://seigle.xyz/in): English version of the agency site.
+
+## Contacto
+
+- Correo: chris@seigle.xyz
+- Sitio: https://seigle.xyz/
