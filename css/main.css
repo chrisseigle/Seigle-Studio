@@ -313,11 +313,11 @@ input, textarea {
 }
 
 .dark-gray {
-  color: #999;
+  color: #595959;
 }
 
 .gray {
-  color: #ccc;
+  color: #595959;
 }
 
 .blue {
@@ -329,7 +329,7 @@ input, textarea {
 }
 
 .pastel {
-  color: #9aa8b1;
+  color: #5f6b73;
 }
 
 .text-black {
@@ -678,10 +678,10 @@ a .la:hover {
   background-color: transparent !important;
 }
 .navbar-custom .nav li.active a {
-  color: #789 !important;
+  color: #4f6577 !important;
 }
 .navbar-custom .nav li.active a:hover {
-  color: #789;
+  color: #4f6577;
 }
 
 .dropdown-menu {
